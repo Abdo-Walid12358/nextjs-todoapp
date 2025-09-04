@@ -1,0 +1,58 @@
+.add-form{
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid white;
+  border-radius: 5px;
+  padding: 15px;
+  margin: 0 auto;
+}
+
+.add-form :is(input, textarea){
+  width: 100%;
+  border: 1px solid white;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 20px;
+  margin-top: 7px;
+}
+.add-form textarea{
+  resize: vertical;
+}
+
+.add-form label{
+  margin-top: 10px;
+  font-size: 22px;
+}
+
+
+.add-form button{
+  width: 100%;
+  border: 2px solid white;
+  border-radius: 5px;
+  padding: 10px;
+  font-size: 20px;
+  margin-top: 20px;
+  background-color: white;
+  color: black;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s ease-out;
+}
+.add-form button:hover{
+  background-color: transparent;
+  color: white;
+}
+
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 600px;
+  border: 2px solid white;
+  border-radius: 5px;
+  padding: 15px;
+  margin: 0 auto;
+  margin-top: 20px;
+}
